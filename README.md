@@ -10,6 +10,8 @@ Globalization made it cheaper to manufacture abroad, and over time that left muc
 
 ## What I found
 
+**In one sentence:** under my assumptions, the limit on NVIDIA's resilience is advanced packaging, not chip fabrication, so the order in which US capacity gets built matters more than the total amount.
+
 ![Where the spending goes](spending_by_country.png)
 
 1. **Risk is concentrated in one company and one place.** TSMC holds the top two positions in the risk ranking, and Taiwan carries far more risk than any other country. The top of the ranking stays the same under four different sets of weights.
@@ -17,6 +19,15 @@ Globalization made it cheaper to manufacture abroad, and over time that left muc
 2. **Reducing risk has a measurable price.** Among current suppliers, going from the cheapest sourcing plan to the safest raises cost by about 3%.
 
 3. **Advanced packaging is the bottleneck.** This was the most interesting result to me. If Taiwan lost half its capacity, NVIDIA could build about 50% of normal output in 2026 and about 70% in 2030. By 2030 the US sites could fabricate and assemble enough, but packaging still falls short, and every chip has to pass through it. New chip factories help much less than expected until packaging capacity catches up.
+
+| Stage | Supply in 2026 | Supply in 2030 |
+|---|---|---|
+| Chip fabrication | 85% | 105% |
+| Advanced packaging | 50% | 70% |
+| Memory | 127% | 144% |
+| Assembly, testing and packaging | 85% | 120% |
+
+*Supply as a share of demand if Taiwan loses half its capacity. Production is limited by the lowest row.*
 
 4. **Moving to the US lowers country risk much more than company risk.** Using all available US capacity cuts spending in Taiwan from about 77% to 55% by 2030, but spending with TSMC only moves from 55% to 53%, because the Arizona fab is still TSMC. In my view the location risk is the more urgent one, but the model shows the two are separate problems.
 
