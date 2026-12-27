@@ -1,0 +1,17 @@
+site,company,category,country,cost_index,2026,2027,2028,2029,2030,status
+TSMC Taiwan fabs,TSMC,Chip fabrication,Taiwan,100,1.0,1.0,1.0,1.0,1.0,Named in NVIDIA 10-K
+Samsung foundry,Samsung,Chip fabrication,South Korea,115,0.3,0.3,0.3,0.3,0.3,Named in NVIDIA 10-K
+TSMC Arizona,TSMC,Chip fabrication,United States,110,0.05,0.10,0.15,0.20,0.25,Producing Blackwell wafers in volume (NVIDIA blog)
+TSMC CoWoS Taiwan,TSMC,Advanced packaging,Taiwan,100,1.0,1.0,1.0,1.0,1.0,CoWoS named in NVIDIA 10-K; provider from outside sources
+Amkor and SPIL Arizona,Amkor and SPIL,Advanced packaging,United States,112,0.0,0.05,0.10,0.15,0.20,Announced April 2025 (NVIDIA blog)
+SK Hynix,SK Hynix,Memory,South Korea,100,0.6,0.6,0.6,0.6,0.6,Named in NVIDIA 10-K
+Samsung memory,Samsung,Memory,South Korea,108,0.4,0.4,0.4,0.4,0.4,Named in NVIDIA 10-K
+Micron Taiwan fabs,Micron,Memory,Taiwan,104,0.25,0.25,0.25,0.25,0.25,Named in NVIDIA 10-K; fab location from Micron
+Micron Japan fab,Micron,Memory,Japan,104,0.15,0.15,0.15,0.15,0.15,Named in NVIDIA 10-K; fab location from Micron
+Micron Idaho,Micron,Memory,United States,108,0.0,0.02,0.05,0.10,0.15,First wafers mid-2027 (Micron)
+Micron New York,Micron,Memory,United States,108,0.0,0.0,0.0,0.0,0.02,First wafers 2030 (Micron 10-Q)
+Hon Hai (Foxconn) Asia,Hon Hai,"Assembly, testing and packaging",Taiwan,100,0.6,0.6,0.6,0.6,0.6,Named in NVIDIA 10-K
+Wistron Asia,Wistron,"Assembly, testing and packaging",Taiwan,102,0.4,0.4,0.4,0.4,0.4,Named in NVIDIA 10-K
+Fabrinet,Fabrinet,"Assembly, testing and packaging",Thailand,106,0.3,0.3,0.3,0.3,0.3,Named in NVIDIA 10-K
+Wistron Fort Worth,Wistron,"Assembly, testing and packaging",United States,110,0.05,0.10,0.15,0.15,0.20,Opened 2026 (NVIDIA blog)
+Foxconn Houston,Hon Hai,"Assembly, testing and packaging",United States,110,0.0,0.05,0.10,0.15,0.20,Under construction (NVIDIA blog)

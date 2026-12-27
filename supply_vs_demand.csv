@@ -1,0 +1,5 @@
+stage,demand,supply 2026,supply 2030
+Chip fabrication,100,85.0,105.0
+Advanced packaging,100,50.0,70.0
+Memory,100,127.5,144.5
+"Assembly, testing and packaging",100,85.0,120.0
