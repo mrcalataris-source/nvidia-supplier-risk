@@ -25,7 +25,19 @@ Globalization made it cheaper to manufacture abroad, and over time that left muc
 ![Resilience](resilience.png)
 
 ![Three strategies](us_path.png)
+## The other charts
 
+**Risk ranking of the suppliers named in NVIDIA's 10-K**
+
+![Risk ranking](risk_ranking.png)
+
+**Where that risk is concentrated**
+
+![Risk by country](risk_by_country.png)
+
+**What each step of risk reduction costs**
+
+![Cost versus risk](cost_vs_risk.png)
 ## How it works
 
 **Part 1: risk scoring.** Each supplier named in NVIDIA's 10-K is rated 1 to 5 on dependence, geography, financial health and difficulty to replace. The score is a weighted average, and a sensitivity test checks whether the ranking holds under different weights.
